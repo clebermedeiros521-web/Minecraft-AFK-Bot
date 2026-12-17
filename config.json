@@ -1,13 +1,6 @@
-const MayAternos = require('@soymaycol/mayaternos');
-
-const botManager = new MayAternos({
-    host: '1111141.aternos.me',
-    port: 15205,
-    username: 'Vigilante',
-    version: '1.20.1',
-    auth: 'offline',
-    movementInterval: 3000,
-    randomMovement: true
-});
-
-botManager.createBot();
+{
+  "serverHost": "1111141.aternos.me",
+  "serverPort": 15205,
+  "serverVersion": "1.21.11",
+  "botUsername": "ServerGuard"
+}
